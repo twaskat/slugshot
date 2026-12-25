@@ -28,3 +28,7 @@ npm run build
 Edit `game.js` for the Three.js scene, controls, collisions, and level logic. Edit `shell.html` for the menus and heads-up display. The build script bundles the game into `dist/index.html`. Rebuild and include the updated HTML when you change the source.
 
 Three.js is distributed under the [MIT license](THREE-LICENSE.txt).
+
+## Run on Railway
+
+Deploy the repository root with `npm run build` as the build command and `npm start` as the start command. The server listens on `0.0.0.0` using Railway’s `PORT`. For a local preview, run `npm start` and open http://localhost:3000.
