@@ -1,0 +1,9 @@
+{
+  "name": "slugshot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Steer a bullet through a lunar obstacle course in 15 cel-shaded 3D levels.",
+  "scripts": { "build": "node build.cjs" },
+  "dependencies": { "three": "0.170.0" },
+  "devDependencies": { "esbuild": "0.28.2" }
+}
